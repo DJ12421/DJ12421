@@ -228,37 +228,11 @@ Co-founded PES University's game development club and led programs where student
 
 | Recognition | Details |
 | :--- | :--- |
-| **Delta Time · 1st in Art, 3rd Overall** | Built the core game mechanics and level progression for the team's entry, *9 Lives*. [Event recap](https://in.linkedin.com/in/d16r7v-17a8n) |
+| **Delta Time · 1st(2024),2nd(2025)** | Built the game assets and level progression for the team. [Event recap](https://in.linkedin.com/in/d16r7v-17a8n) |
 | **Google Gen AI Academy APAC · Cohort 3 Ideathon** | Built Foresight as an applied Gemini project. [Project](https://github.com/DJ12421/4sight) |
 | **GitHub · Pull Shark ×2** | Recognition for merged pull requests. [GitHub achievements](https://github.com/DJ12421?achievement=pull-shark&tab=achievements) |
 
 </div>
-
----
-
-## Certifications
-
-Public training and credential resources.
-
-<p align="center">
-  <a href="https://aws.amazon.com/certification/"><img src="https://img.shields.io/badge/AWS-Certification_Catalog-4C1D95?style=flat-square&amp;labelColor=18112B" alt="AWS certification catalog"></a>
-  <a href="https://www.oracle.com/education/certification/"><img src="https://img.shields.io/badge/Oracle-Certification_Catalog-5B21B6?style=flat-square&amp;labelColor=18112B" alt="Oracle certification catalog"></a>
-  <a href="https://nptel.ac.in/"><img src="https://img.shields.io/badge/NPTEL-Course_Catalog-4338CA?style=flat-square&amp;labelColor=18112B" alt="NPTEL course catalog"></a>
-  <a href="https://learningnetwork.cisco.com/s/exam-topics-and-study-materials"><img src="https://img.shields.io/badge/Cisco-Certification_Resources-3730A3?style=flat-square&amp;labelColor=18112B" alt="Cisco certification resources"></a>
-</p>
-
----
-
-## Coding Profiles
-
-My public code is on [GitHub](https://github.com/DJ12421?tab=repositories). The badges below link to practice platforms.
-
-<p align="center">
-  <a href="https://leetcode.com/problemset/"><img src="https://img.shields.io/badge/LeetCode-4C1D95?style=for-the-badge&amp;logo=leetcode&amp;logoColor=white" alt="LeetCode practice problems"></a>
-  <a href="https://www.geeksforgeeks.org/explore"><img src="https://img.shields.io/badge/GeeksforGeeks-5B21B6?style=for-the-badge&amp;logo=geeksforgeeks&amp;logoColor=white" alt="GeeksforGeeks practice problems"></a>
-  <a href="https://www.hackerrank.com/domains"><img src="https://img.shields.io/badge/HackerRank-4338CA?style=for-the-badge&amp;logo=hackerrank&amp;logoColor=white" alt="HackerRank practice problems"></a>
-  <a href="https://www.codechef.com/practice"><img src="https://img.shields.io/badge/CodeChef-3730A3?style=for-the-badge&amp;logo=codechef&amp;logoColor=white" alt="CodeChef practice problems"></a>
-</p>
 
 ---
 
